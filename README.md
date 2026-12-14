@@ -1,45 +1,31 @@
 
-pygame : ->
+## Space Shooter is a 2D Arcade style game made with PyGame.
 
-.init() : Initialize the PyGame
-.QUIT : eans the user clicked X to close your window
-.KEYDOWN : Checks if a key is pressed
+To use it download the repo using, 
 
-pygame.image : ->
+<strong>git clone https://github.com/Rushikesh-M09/Space-Shooter.git <br>
+cd Space-Shooter</strong>
 
-.load('') : Provide the path of the image to be loaded
+Once downloaded initialize project using,
 
-pygame.display : ->
+<strong>
+uv init<br>
+uv add pygame-ce</strong>
 
-.set_mode(w, h) : Creates a window of specified w, h
-.set_caption("") : To set the window title
-.set_icon(variable) : used to set windo icon stored in a variable
-.update() : Updates the screen with every frame
+<br>
+or create and activate virtual environment, once activated install dependencies,
 
-pygame.event : ->
+<br>
 
-.get() : Poll for events
+<strong>python -m venv .venv<br>
+source .venv/bin/activate<br>
+pip install pygame-ce<br></strong>
 
-pygame.mixer : ->
+execute the file,
 
-.Sound() : Used to provide in game sound effects
-.play() : Used to play the sound file
+<strong>uv run main.py</strong>
 
-.mixer.music : ->
+or
 
-.load('') : Used to load a misic file
-.play() : Used to play the music file, Play repeatively if provided -1
-
-
-screen : ->
-
-.fill((RGB)) : Fills the screen with specified color
-.blit() : Used to draws objects on the screen
-
-event : ->
-
-.type : Checks if an event is occured by typing
-.key : Used to check which key should triger an event
-[key such as 'K-A' to 'K_Z'
-special keys 'K_SPACE', 'K_LEFT', 'K_RIGHT', 'K_UP', K_DOWN', etc.]
+<strong>python -m main.py</strong>
 
